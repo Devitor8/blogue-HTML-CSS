@@ -1,0 +1,348 @@
+body{
+    margin: 0;
+}
+header{
+    grid-area: header;  background: #008000;}
+{
+    grid-area: nav; background: lightgreen;}
+{
+    grid-area: section; background: lightcoral;}
+footer{
+    grid-area: footer; background: #008000;}
+
+.titulo{
+  display: flex;
+    align-items: center;
+    justify-content: center; 
+    height: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.tiverde{
+ display: flex;
+ width: 10%;                                                              
+  position: absolute;
+  top: 65px;
+  left: 10%;
+  text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+
+}
+.descarteincorreto{
+     display: flex;
+ width: 15%;                                                              
+  position: absolute;
+  top: 65px;
+  left: 25%;
+    text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+.gestaoderesiduos{
+        display: flex;
+ width: 15%;                                                              
+  position: absolute;
+  top: 65px;
+  right: 5%; 
+    text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+.lixoeletronico{
+         display: flex;
+ width: 10%;                                                              
+  position: absolute;
+  top: 65px;
+  right: 28%; 
+    text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+.informacao1{
+ display: flex;
+ width: 10%;                                                              
+  position: absolute;
+  top: 65px;
+  left: 5%;
+
+}
+.conteudo1{
+    height: 350px;
+    width: 25%;
+    display: flex;
+    position: absolute;
+    left: 15%;
+    top: 400px;
+}
+img{
+    width: 110%;
+    height: 420px;
+    display: flex;
+    position: absolute;
+    top: 0px;
+    right: 0%;
+    border-radius: 20px 20px 0px 0px;
+}
+
+.divtitulo1{
+height: 80px;
+    width: 8%;
+    display: flex;
+    position: relative;
+ left: 12.5%;
+    top: 560px;
+    background-color: #363636;
+    opacity: 0.5;
+    border-radius: 0px 20px 20px 0px;
+}
+.titulo1{
+        display: flex;
+    position: absolute;
+    left: 13%;
+    top: 720px;
+color: rgb(255, 255, 255);
+font-family: Arial, Helvetica, sans-serif;
+font-weight: bold;
+font-size: 25px; 
+}
+
+.conteudoinformacao1{
+    height: 350px;
+    width: 25.8%;
+    display: flex;
+    position: absolute;
+    left: 12.5%;
+    top: 810px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    opacity: 0;
+     color: #008000;
+     padding: 17px;
+}
+.hiperlinktiverde{
+    text-decoration: none;
+    color: #008000;
+}
+.hiperlinklixoeletronico{
+    text-decoration: none;
+    color: #008000;
+}
+.hiperlinklidescartedemaneiraincorreta{
+    text-decoration: none;
+    color: #008000;
+}
+.hiperlinklixoeletronico{
+     text-decoration: none;
+    color: #008000;
+}
+.conteudo2{
+     height: 350px;
+    width: 25%;
+    display: flex;
+    position: absolute;
+    left: 15%;
+    top: 1100px;
+}
+.containerconteudo2{
+      height: 80px;
+    width: 27%;
+    display: flex;
+    position: absolute;
+    left: 12.5%;
+    top: 1420px;
+    background-color: #363636;
+    opacity: 0.5;
+    border-radius: 0px 20px 20px 0px;
+}
+
+.conteudotitulolixoeletronico{
+       display: flex;
+    position: absolute;
+    left: 13%;
+    top: 1428px;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: bold;
+font-size: 13px; 
+}
+
+.conteudoinformacao2{
+    height: 350px;
+    width: 25.8%;
+    display: flex;
+    position: absolute;
+    left: 12.5%;
+    top: 1510px;
+    padding: 17px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #008000;
+    opacity: 0;
+}
+.conteudo3{
+     height: 350px;
+    width: 25%;
+    display: flex;
+    position: absolute;
+    right: 15%;
+    top: 400px;
+}
+.conteudoinformacao3{
+    height: 350px;
+    width: 25.8%;
+    display: flex;
+    position: absolute;
+   right: 15%;
+    top: 795px;
+    padding: 17px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #008000;
+    opacity: 0;
+}
+.conteudotitulogestaoresiduo{
+        display: flex;
+    position: absolute;
+    right: 17%;
+    top: 730px;
+color: rgb(255, 255, 255);
+font-family: Arial, Helvetica, sans-serif;
+font-weight: bold;
+font-size: 12px; 
+}
+.containerconteudo3{
+    height: 80px;
+    width: 27%;
+    display: flex;
+    position: absolute;
+    right: 15%;
+    top: 720px;
+    background-color: #363636;
+    opacity: 0.5;
+    border-radius: 0px 20px 20px 0px;
+}
+
+.conteudo4{
+         height: 350px;
+    width: 25%;
+    display: flex;
+    position: absolute;
+    right: 15%;
+    top: 1260px;
+}
+
+.conteudoinformacao4{
+   height: 350px;
+    width: 25.8%;
+    display: flex;
+    position: absolute;
+   right: 15%;
+    top: 1675px;
+    padding: 17px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #008000;
+    opacity: 0;
+}
+
+.containerconteudo4{
+      height: 80px;
+    width: 24%;
+    display: flex;
+    position: absolute;
+    right: 18.5%;
+    top: 1570px;
+    background-color: #363636;
+    opacity: 0.5;
+    border-radius: 0px 20px 20px 0px;
+}
+.conteudotitulooqueelixoeletronico{
+      display: flex;
+    position: absolute;
+    right: 20%;
+    top: 1575px;
+color: rgb(255, 255, 255);
+font-family: Arial, Helvetica, sans-serif;
+font-weight: bold;
+font-size: 15px; 
+opacity: 1;
+}
+.conteudoinformacao1:hover{
+    opacity: 1;
+}
+.conteudoinformacao2:hover{
+opacity: 1;
+}
+.conteudoinformacao3:hover{
+    opacity: 1;
+}
+.conteudoinformacao4:hover{
+opacity: 1;
+}
+footer{
+    height: 700px;
+    width: 100%;
+    display: flex;
+    position: absolute;
+top: 2250px;
+}
+.titulodorodape{
+    display: flex;
+    position: absolute;
+    align-items: center;
+    left: 10%;
+    height: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+   
+}
+.nomevitor{
+    display: flex;
+    position: absolute;
+    bottom: 500px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+left: 10%;
+}
+.nomerodrigo{
+    display: flex;
+    position: absolute;
+    bottom: 400px;
+      color: white;
+    font-family: Arial, Helvetica, sans-serif;
+left: 10%;
+}
+.nomeygor{
+    display: flex;
+    position: absolute;
+    bottom: 300px;
+      color: white;
+    font-family: Arial, Helvetica, sans-serif;
+left: 10%;
+}
+.nomematheus{
+    display: flex;
+    position: absolute;
+    bottom: 200px;
+      color: white;
+    font-family: Arial, Helvetica, sans-serif;
+left: 10%;
+}
+.nomevitoria{
+        display: flex;
+    position: absolute;
+    bottom: 100px;
+      color: white;
+    font-family: Arial, Helvetica, sans-serif;
+left: 10%;
+}
